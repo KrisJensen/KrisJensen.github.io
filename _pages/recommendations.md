@@ -45,11 +45,6 @@ It uses a combination of computational modelling and causal perturbations to con
 The human brain has ~100 billion neurons, the mouse brain ~100 million, and the fly brain just 100,000. However, we're increasingly beginning to understand how function and cognition arises from these 100,000 fly neurons, and this talk gives an awesome overview of how this understanding emerges in the context of the <i>Drosophila</i> navigation system.
 
 {: style="text-align: justify" }
-<a class="rec" href="https://bcs.mit.edu/news-events/media/seminar-earl-miller-working-memory-20">Working memory 2.0</a><br>
-<b>Earl Miller (2020)</b><br>
-As someone who does not work on working memory, this seminar was an awesome introduction to decades of work on how prefrontal cortex helps solve working memory tasks as well as a cool appetizer for new work looking at how the activity of neurons in PFC interact with brain-wide signals and oscillations.
-
-{: style="text-align: justify" }
 <a class="rec" href="http://online.kitp.ucsb.edu/online/snav18/stensmyr/">Where the wild things are - the biology of non-commensal Drosophila melanogaster in Southern Africa</a><br>
 <b>Marcus Stensmyr (2018)</b><br>
 A thrilling tale of an impressive quest to discover why <i>Drosophila melanogaster</i> loves oranges despite oranges not being native to Southern Africa where the wild <i>Drosophilae</i> live.
@@ -79,6 +74,20 @@ Walks through how to set up a new project, write modular code, and how to test a
 This tutorial provides a very useful overview of the policy gradient methods that underlie much of modern reinforcement learning, and Sham Kakade does an excellent job explaining things in a way that provides intuition to accompany the equations.
 
 ## Papers
+
+{: style="text-align: justify" }
+<a class="rec" href="https://proceedings.neurips.cc/paper/1994/file/024d7f84fff11dd7e8d9c510137a2381-Paper.pdf">A Model of the Neural Basis of the Rat's Sense of Direction</a><br>
+<b>William Skaggs et al. (1994)</b><br>
+This is an incredible example of how useful and insightful pure theory work can be in neuroscience.
+Taking inspiration from early experiments on spatial coding, Skaggs and colleagues proposed a model of how the head direction system could integrate vestibular and visual information.
+The model was simple enough that most of the paper consists of a schematic and a qualitative description, but it turned out to predict remarkably large parts of the fruit fly head direction circuit 25 years later!
+
+{: style="text-align: justify" }
+<a class="rec" href="https://www.nature.com/articles/s41586-020-03051-4">Mastering Atari, Go, chess and shogi by planning with a learned model</a><br>
+<b>Julian Schrittwieser et al. (2020)</b><br>
+In this work, Schrittwieser and colleagues designed a machine learning system that achieves superhuman performance in challenging strategic games by planning with a learned world model.
+This is in itself a very impressive feat, but another insightful aspect of this work is the idea that you can good policies by generating supervised training targets through model-based search rather than relying on noisy reinforcement learning.
+I think it is quite plausible that something along these lines happens in the human brain as well.
 
 {: style="text-align: justify" }
 <a class="rec" href="https://www.biorxiv.org/content/10.1101/2024.08.13.607810v1">The brain simulates actions and their consequences during REM sleep</a><br>
